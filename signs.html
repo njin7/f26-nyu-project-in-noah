@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Library | Test Drive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Test Drive</a>
+    <nav>
+      <ul>
+        <li><a href="index.html#how-it-works">Lessons</a></li>
+        <li><a href="signs.html">Sign Library</a></li>
+        <li><a href="index.html#review-mistakes">Review Mistakes</a></li>
+        <li><a href="index.html#settings">Settings</a></li>
+      </ul>
+    </nav>
+    <button>Start practicing</button>
+  </header>
+
+  <main class="page">
+    <!-- I moved the signs library here from index.html so it has its own page -->
+    <section id="dynamic-content">
+      <h1>Road signs to know</h1>
+      <label for="sign-search">Search for a sign</label>
+      <input type="search" id="sign-search" placeholder="Example: stop">
+      <p id="count"></p>
+      <p id="quiz-message"></p>
+      <div id="content-container">
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

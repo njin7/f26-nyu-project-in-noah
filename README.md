@@ -125,6 +125,31 @@ Where did you use Flexbox instead of Grid, and why?
 What's one thing in your layout that still doesn't match your mockup?
 - My navbar/logo orientation are still stacked on top of each other and I still need to figure out how to make visible cards for each of the grid items.
 
+Week 12 [11/29/26]
+
+**Main user story:** As a new driver, I want to learn what road signs mean before I get on the road so that I feel confident and know what to do when I see one.
+**Live page:** [\[GitHub Pages link\]](https://shady-skeleton-jr7q4vw99j4xcqrpj-5500.app.github.dev/index.html)
+
+**Punch list results**
+- Must-ship items finished: Sign Library must be functional/responsive (story audit + user test), More than just my landing page because right now, everything is on my landing page (story audit), Sign Quiz (User Test)
+
+- Items I cut, and why: Ended up cutting anything simulation related because it was too big for the scope of this project.
+
+**What my user test showed:** What did your tester struggle with, and what did you change because of it? 
+- My user struggled with finding the sign library. After clicking the sign library button, they expected to be redirected to a new page, but since my "sign library" button did not do anything, they were left a little confused. I ended up adding an entirely new page dedicated to the sign library and I made sure that all link buttons are functional and responsive.
+
+**What changed since my Week 4 mockup, and why (if anything):**
+- I ended up cutting out all the simulation content because it did not fit within the scope of this project. However, I will continue to develop it outside of this class for my thesis project.
+
+**The hardest problem this semester, and how I solved it:**
+- I think the hardest problem this semester was honestly figuring out how to link buttons to a new page AND working on the sign quiz cards. Fortunately, referencing the class code-alongs and working with Claude really helped me piece together how to get the proper syntax and commands. Particularly, I went back and forth with whatever we covered in class (especially the completed codespace) and my codespace to see if there was anything I could "copy" over and apply for my project.
+
+**What I'd build next if I had more time:**
+- I would want to build out more pages for my website and include fancier features and animations 
+
+**AI use:**
+- I used Claude throughout the semester. It helped plan and write my HTML, CSS, and JavaScript (layout, sign cards, show answer, search, splitting the site into two pages), and it helped me fix Git sync errors and CSS bugs. Whenever I couldn't bridge the gap between my project and the code-alongs from class, I would ask Claude to help me piece together how to fix or create newer components/portions of my website. 
+
 Week 11 [11/23/26]
 
 USER STORY AUDIT
@@ -146,42 +171,42 @@ Criterion 3:
 
 USER TEST NOTES (filled in by the maker)
 Maker: Noah
-Tester:
+Tester: Kelly
 
 Who the user is (one sentence): People who are learning about the basics of traffic laws and traffic signage
 
 Task 1 (full main story): Learn about each of the differnt traffic signs
   Completed?  Yes
   Where they hesitated or got stuck: Tried to click on the "sign library" 
-  What they said they expected: 
+  What they said they expected: They expected to be taken to the sign library.
 
 Task 2: Search for a specific traffic sign (e.g., "School Zone") that you want to review
   Completed?  Yes
   Where they hesitated or got stuck: Did not hesitate or get stuck
-  What they said they expected:
+  What they said they expected: N/A
 
 Task 3 (optional):
   Completed?  Yes / With trouble / No
-  Where they hesitated or got stuck:
-  What they said they expected:
+  Where they hesitated or got stuck: N/A
+  What they said they expected: N/A
 
 Tester's one-line takeaway (ask them at the end):
-"The one thing I'd fix first is..."  
+"The one thing I'd fix first is making it so that clicking on the 'sign library' button actually takes you to the sign library"  
 
 PUNCH LIST
 
 MUST SHIP (aim for 3–5 items; note where each came from: story audit or user test)
--
--
--
+- Sign Library must be functional/responsive (story audit + user test)
+- More than just my landing page because right now, everything is on my landing page (story audit)
+- Sign Quiz (User Test)
 
 NICE TO HAVE
--
--
+- Micro-animations
+- Graphics (AI-generated graphics?)
 
 CUT (item, then why)
--
--
+- Driving Simulation: Unfortunately, this portion did not fit the scope of this project. But I will continue to explore it outside of this class for my Thesis project!
+- Driving Lesson Cards: Did not fit the scope of this project.
 
 Week 10 [11/22/26]
 

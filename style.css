@@ -306,3 +306,36 @@ section {
   color: var(--color-accent);
   font-weight: 600;
 }
+
+/* NAV BAR COLORS: dark navy bar with white text */
+header {
+  background-color: #334155;
+}
+
+header a,
+header .logo {
+  color: #FFFFFF;
+}
+
+/* start practicing button: white so it shows up on the navy bar */
+header button {
+  background-color: #FFFFFF;
+  color: #334155;
+  border-color: #FFFFFF;
+}
+
+/* browse sign library: a link that looks like a button, so it can go to signs.html */
+.button-link {
+  display: inline-block;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #F8FAFC;
+  background-color: #334155;
+  border: 2px solid #334155;
+  border-radius: 8px;
+  padding: 16px 24px;
+  margin-right: 16px;
+  margin-bottom: 16px;
+  text-decoration: none;
+}
