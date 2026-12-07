@@ -125,7 +125,12 @@ Where did you use Flexbox instead of Grid, and why?
 What's one thing in your layout that still doesn't match your mockup?
 - My navbar/logo orientation are still stacked on top of each other and I still need to figure out how to make visible cards for each of the grid items.
 
-Week 12 [11/29/26]
+
+Week 12 [12/6/26]
+
+AI-Use: I had Claude double-check my code to ensure that everything looked okay. I did consult Claude to teach me how to animate the drop-down animation/transition of my "show answer" buttons because I wasn't entirely sure how to do that on my own. But for the rest of the animations on the website, I referenced and "copied" some bits from the completed code that we worked on in class last week. 
+
+Week 11 [11/29/26]
 
 **Main user story:** As a new driver, I want to learn what road signs mean before I get on the road so that I feel confident and know what to do when I see one.
 **Live page:** [\[GitHub Pages link\]](https://shady-skeleton-jr7q4vw99j4xcqrpj-5500.app.github.dev/index.html)
@@ -150,7 +155,7 @@ Week 12 [11/29/26]
 **AI use:**
 - I used Claude throughout the semester. It helped plan and write my HTML, CSS, and JavaScript (layout, sign cards, show answer, search, splitting the site into two pages), and it helped me fix Git sync errors and CSS bugs. Whenever I couldn't bridge the gap between my project and the code-alongs from class, I would ask Claude to help me piece together how to fix or create newer components/portions of my website. 
 
-Week 11 [11/23/26]
+Week 11 [11/29/26]
 
 USER STORY AUDIT
 

@@ -339,3 +339,58 @@ header button {
   margin-bottom: 16px;
   text-decoration: none;
 }
+
+
+/* Animations/transitions (Week 12) */
+
+/* buttons: lift + tilt and turn yellow-orange-ish on hover */
+button,
+.button-link {
+  transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+button:hover,
+.button-link:hover {
+  transform: translateY(-4px) rotate(-2deg);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  background-color: #F59E0B;
+  border-color: #F59E0B;
+  color: #0F172A;
+}
+
+/* card links: same yellow-orange on hover */
+.card a {
+  padding: 0 8px;
+  border-radius: 8px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.card a:hover {
+  background-color: #F59E0B;
+  color: #0F172A;
+}
+
+/* answer drops down when 'Show answer' is clicked */
+@keyframes dropDown {
+  from { opacity: 0; transform: translateY(-16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.answer {
+  animation: dropDown 0.4s ease;
+}
+
+/* Hide answer button stays yellow-orange while the card is open */
+.is-open button {
+  background-color: #F59E0B;
+  border-color: #F59E0B;
+  color: #0F172A;
+}
+
+/* big screens: hero text and buttons on the left, picture on the right */
+@media (min-width: 1024px) {
+  .hero {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}

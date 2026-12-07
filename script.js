@@ -17,7 +17,7 @@ const signs = [
   {
     name: "Speed Limit",
     category: "Regulatory sign",
-    meaning: "The fastest speed allowed on this raod.",
+    meaning: "The fastest speed allowed on this road.",
     action: "Keep your speed at or below the number on the sign."
   },
   {
@@ -89,6 +89,10 @@ function render() {
     category.textContent = sign.category;
     meaning.textContent = "What it means: " + sign.meaning;
     action.textContent = "What to do: " + sign.action;
+
+    // Answer drop down animation/transition
+    meaning.className = "answer";
+    action.className = "answer";
 
     // Append to structure
     itemDiv.appendChild(title);
